@@ -1,0 +1,52 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+venv311/
+env/
+
+# Secrets and environment files
+.env
+.env.*
+*.key
+*.pem
+*.jks
+*.keystore
+
+# Databases, SQL dumps, and backups
+*.db
+*.sqlite
+*.sqlite3
+*.sql
+*.dump
+backups/
+
+# Logs and runtime caches
+logs/
+*.log
+.pytest_cache/
+.project_intelligence_cache.json
+
+# Binaries, APKs, and design scratch folders
+*.apk
+release_review/
+.mockups/
+
+# Flutter / Dart build artifacts
+.dart_tool/
+build/
+.flutter-plugins*
+
+# OS and editor metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+.claude/
+
+# Note: Do not ignore screenshots/ so showcase images can be committed
