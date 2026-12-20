@@ -105,7 +105,9 @@ High-level folder layout (folder names only; private source code is not included
 
 > All screenshots use demo/test accounts (`Demo Owner`, `Demo Karkhana Head`, `Demo Assorter`, `QA Supplier Ltd`, `KP-TEST-001`) with sensitive coordinates blurred.
 
-**Quick Jump:** [Launch & Auth](#1-launch-onboarding--login) • [Owner](#2-owner-mobile-experience) • [Karkhana Head](#3-karkhana-head-mobile-experience) • [Assorter](#4-assorter-dashboard) • [QR Attendance](#5-worker--assorter-qr-attendance-flow) • [Pramukh AI](#6-pramukh-ai-multilingual-assistant) • [Reports](#7-owner-reports) • [Windows Desktop](#8-windows-desktop-karkhana-shell) • [Security](#9-shared-account-security)
+**Flow:** Launch & Auth → Owner → Karkhana Head (Mobile & Desktop) → Assorter & Worker → Shared AI & Security
+
+**Quick Jump:** [Launch & Auth](#1-launch-onboarding--login) • [Owner](#2-owner-experience-mobile) • [Karkhana Head (Mobile)](#3-karkhana-head-experience-mobile) • [Karkhana Head (Desktop)](#4-karkhana-head-experience-windows-desktop) • [Assorter & Worker](#5-assorter--worker-experience-mobile) • [Shared Features (AI & Security)](#6-shared-features-across-roles)
 
 ---
 
@@ -119,7 +121,9 @@ High-level folder layout (folder names only; private source code is not included
 
 ---
 
-### 2. Owner Mobile Experience
+### 2. Owner Experience (Mobile)
+
+#### 2a. Dashboard, Payables & Sidebar Drawer
 
 ![Owner Mobile Dashboard, Payables & Sidebar Drawer](screenshots/02-owner-dashboard.png)
 
@@ -137,7 +141,7 @@ High-level folder layout (folder names only; private source code is not included
   - **`HISTORY`** activity feed (`View All →`, e.g., `Purchased Packet Parcel`, `Combined into production lot`).
 - **Sidebar Drawer:** Profile header (`Demo Owner`, `Owner` role badge), **Account** (`Profile`, `Settings`, `Change Password`), **Support** (`Help & Support`, `About App`), **`Logout`** action button, and footer (`Version 1.0.0 — Pramukh Diamonds`).
 
-#### Owner Parcel Purchase Entry (`Sauda Slip`)
+#### 2b. Parcel Purchase Entry (`Sauda Slip`)
 
 ![Owner Purchase Entry — Sauda Slip & Supplier Selection](screenshots/02b-owner-purchase-entry.png)
 
@@ -145,9 +149,19 @@ High-level folder layout (folder names only; private source code is not included
 - **Live `SAUDA SLIP` Preview Card:** Dynamically reflects `Suppliers` (`QA Supplier Ltd`), `Dalal` (optional), `Diamond Type` (`Natural` / `CVD`), `Total Carat` (`58 ct`), `Rate / Carat` (`₹145 /ct`), date (`Today`), and auto-calculated **`Total Amount`** (`₹8,410`).
 - **Parties & Entry Form:** `SUPPLIERS` selector (`QS` badge, checked state), optional `DALAL` dropdown (`Select Dalal`), `Total Carat` & `Rate / Carat` inputs, `Natural` / `CVD` segmented toggle, date picker (`Today`), optional `Remarks`, and pinned **`Save Purchase`** CTA.
 
+#### 2c. Owner Reports (`Main Stock`, `4P` & `OUT`)
+
+![Owner Reports — Main Stock, 4P & OUT Breakdown](screenshots/07-accounting-and-reports.png)
+
+- **Header:** Pill-styled Back button, **`Reports`** title, and AI Assistant shortcut.
+- **Bottom Navbar (5 Tabs):** `Home` • `Stock` • `Money` • **`Reports`** • `More`.
+- **Category Tabs:** `Dalal` | `Supplier` | **`Main Stock`**.
+- **Summary Card:** **`1028`** (`Completed Output`), **`WEIGHT`** (`152.50 ct`), **`TAIYYAAR`** (`24`), and **`MANUFACTURER`** (`560`).
+- **Breakdown Filters & Cards:** `All` • `4P` • `OUT` filter chips with mini visual distribution bars for **`4P`** (`828 pcs`, `122.50 ct`, `49 process runs`) and **`OUT`** (`200 pcs`, `30.00 ct`, `12 process runs`).
+
 ---
 
-### 3. Karkhana Head Mobile Experience
+### 3. Karkhana Head Experience (Mobile)
 
 #### 3a. Pipeline Dashboard, Stock Explorer & Parcel Journey
 
@@ -202,59 +216,7 @@ High-level folder layout (folder names only; private source code is not included
 
 ---
 
-### 4. Assorter Dashboard
-
-![Assorter Dashboard — Parcels, Cuts & Weekly Throughput](screenshots/04-assorter-parcels-cuts.png)
-
-- **Header:** Profile avatar (`D`), AI Assistant shortcut, Notifications bell, greeting (`GOOD AFTERNOON — Demo Assorter`), date, and quick **`Check In`** pill (fingerprint icon).
-- **Bottom Navbar (5 Tabs with Center Action):** `Home` • `Parcels` • **`Scan`** (raised circular QR button) • `Assorting` • `More`.
-- **Dashboard Cards:**
-  - KPI strip: `IN HAND` (`0.0 CRT`) • `CUTS TODAY` (`0.0 CRT split`) • `SORTED TODAY` (`0 pcs graded`) • `HOURS TODAY` (`shift ledger`).
-  - Status banner: `ALL CLEAR — Ledger Balanced` (*"No pending work right now"*).
-  - **`Weekly Throughput`** chart (`Cuts` vs `Sorted`, last 7 days) and **`Recent Journal`** (`Trace All →`).
-
----
-
-### 5. Worker & Assorter QR Attendance Flow
-
-![Worker & Assorter QR Attendance Flow — Scan, Confirm, Check-In & History](screenshots/05-worker-qr-attendance.png)
-
-- **Step 1 — QR Scanner (`Mark Attendance`):** Dark camera viewfinder with blue targeting brackets, animated red scan line, *"Align QR Code within targets"*, and bottom **`Attendance Instructions`** sheet (fit QR inside brackets, wait for haptic confirmation, keep lens clean).
-- **Step 2 — Confirmation Dialog:** Blurred background with centered **`Confirm Attendance`** modal (*"Are you sure you want to log your attendance for today?"*), `Cancel` and **`Confirm`** buttons.
-- **Step 3 — Success Feedback:** Green checkmark confirmation — **`Check-In Successful!`** (*"Welcome, Demo Assorter! You are marked present for today."*), **`Back to Dashboard`** button, and `Scan Again` action.
-- **Step 4 — Attendance History (`My Attendance`):**
-  - Top tabs: `Today` | **`History`**; range switcher: `Week` | **`Month`** | `Custom`; date picker (`21 Nov 2026 – 20 Dec 2026`, `Change >`).
-  - Summary KPIs: `Total Hours` (`0.0h`) • `Present Days` (`1`) • `Avg / Day` (`0.0h`).
-  - **`Hours Graph`** trend card and **`Attendance Logs`** list showing date, `In` / `Out` timestamps, and approval status (`Pending Approval`).
-
----
-
-### 6. Pramukh AI (Multilingual Assistant)
-
-![Pramukh AI — Multilingual Assistant Home, Clarification, Grounded Stock Reply & Attendance Query](screenshots/06-ai-assistant-chat.png)
-
-- **Header:** Back button, **`Pramukh AI`** badge with active model subtitle (`gemini-flash-latest`), **Chat History / Saved** icon, and **Provider / Model Settings** icon.
-- **Bottom Input Bar:** **`+`** attachment/action button, multilingual prompt field (*"Speak or type in Hindi / Gujarati..."* / *"Ask about workers, stock or salary..."*), and **Voice Microphone** button.
-- **Home Screen:** Centered sparkle emblem, *"How can I help you today? — Ask about workers, stock, salary or reports"*, and one-tap suggestion chips (`Show today's attendance`, `How many workers are absent today?`, `Show today's stock overview`, `Who is absent today?`).
-- **Smart Clarification (Hinglish):** When asked an ambiguous query (`Show today's stock overview`), Pramukh AI asks a natural follow-up in Hinglish: *"Stock se aap available stock, production stock, completed stock, ya worker-wise stock me se kiski baat kar rahe hain?"*
-- **Grounded Live ERP Data Reply:** After clarifying `available stock`, returns structured real-time metrics (`Total Diamonds: 199 pcs`, `Total Carat Weight: 255.955 cts`, `Total Stock Value: ₹19,14,000.00`, `Total Parcels: 168 parcels`) and offers deeper breakdowns by shape, charni/sieve size, or lot.
-- **Attendance Query:** Handles direct HR lookups (`How many workers are absent today?` → `"There are currently 0 attendance logs."`).
-
----
-
-### 7. Owner Reports
-
-![Owner Reports — Main Stock, 4P & OUT Breakdown](screenshots/07-accounting-and-reports.png)
-
-- **Header:** Pill-styled Back button, **`Reports`** title, and AI Assistant shortcut.
-- **Bottom Navbar (5 Tabs):** `Home` • `Stock` • `Money` • **`Reports`** • `More`.
-- **Category Tabs:** `Dalal` | `Supplier` | **`Main Stock`**.
-- **Summary Card:** **`1028`** (`Completed Output`), **`WEIGHT`** (`152.50 ct`), **`TAIYYAAR`** (`24`), and **`MANUFACTURER`** (`560`).
-- **Breakdown Filters & Cards:** `All` • `4P` • `OUT` filter chips with mini visual distribution bars for **`4P`** (`828 pcs`, `122.50 ct`, `49 process runs`) and **`OUT`** (`200 pcs`, `30.00 ct`, `12 process runs`).
-
----
-
-### 8. Windows Desktop Karkhana Shell
+### 4. Karkhana Head Experience (Windows Desktop)
 
 ![Windows Desktop Shell — Overview Dashboard & Diamond Flow Pipeline](screenshots/08-desktop-karkhana-shell.png)
 
@@ -268,7 +230,47 @@ High-level folder layout (folder names only; private source code is not included
 
 ---
 
-### 9. Shared Account Security
+### 5. Assorter & Worker Experience (Mobile)
+
+#### 5a. Assorter Dashboard
+
+![Assorter Dashboard — Parcels, Cuts & Weekly Throughput](screenshots/04-assorter-parcels-cuts.png)
+
+- **Header:** Profile avatar (`D`), AI Assistant shortcut, Notifications bell, greeting (`GOOD AFTERNOON — Demo Assorter`), date, and quick **`Check In`** pill (fingerprint icon).
+- **Bottom Navbar (5 Tabs with Center Action):** `Home` • `Parcels` • **`Scan`** (raised circular QR button) • `Assorting` • `More`.
+- **Dashboard Cards:**
+  - KPI strip: `IN HAND` (`0.0 CRT`) • `CUTS TODAY` (`0.0 CRT split`) • `SORTED TODAY` (`0 pcs graded`) • `HOURS TODAY` (`shift ledger`).
+  - Status banner: `ALL CLEAR — Ledger Balanced` (*"No pending work right now"*).
+  - **`Weekly Throughput`** chart (`Cuts` vs `Sorted`, last 7 days) and **`Recent Journal`** (`Trace All →`).
+
+#### 5b. QR Attendance Check-In Flow & History
+
+![Worker & Assorter QR Attendance Flow — Scan, Confirm, Check-In & History](screenshots/05-worker-qr-attendance.png)
+
+- **Step 1 — QR Scanner (`Mark Attendance`):** Dark camera viewfinder with blue targeting brackets, animated red scan line, *"Align QR Code within targets"*, and bottom **`Attendance Instructions`** sheet (fit QR inside brackets, wait for haptic confirmation, keep lens clean).
+- **Step 2 — Confirmation Dialog:** Blurred background with centered **`Confirm Attendance`** modal (*"Are you sure you want to log your attendance for today?"*), `Cancel` and **`Confirm`** buttons.
+- **Step 3 — Success Feedback:** Green checkmark confirmation — **`Check-In Successful!`** (*"Welcome, Demo Assorter! You are marked present for today."*), **`Back to Dashboard`** button, and `Scan Again` action.
+- **Step 4 — Attendance History (`My Attendance`):**
+  - Top tabs: `Today` | **`History`**; range switcher: `Week` | **`Month`** | `Custom`; date picker (`21 Nov 2026 – 20 Dec 2026`, `Change >`).
+  - Summary KPIs: `Total Hours` (`0.0h`) • `Present Days` (`1`) • `Avg / Day` (`0.0h`).
+  - **`Hours Graph`** trend card and **`Attendance Logs`** list showing date, `In` / `Out` timestamps, and approval status (`Pending Approval`).
+
+---
+
+### 6. Shared Features Across Roles
+
+#### 6a. Pramukh AI (Multilingual Voice & Text Assistant)
+
+![Pramukh AI — Multilingual Assistant Home, Clarification, Grounded Stock Reply & Attendance Query](screenshots/06-ai-assistant-chat.png)
+
+- **Header:** Back button, **`Pramukh AI`** badge with active model subtitle (`gemini-flash-latest`), **Chat History / Saved** icon, and **Provider / Model Settings** icon.
+- **Bottom Input Bar:** **`+`** attachment/action button, multilingual prompt field (*"Speak or type in Hindi / Gujarati..."* / *"Ask about workers, stock or salary..."*), and **Voice Microphone** button.
+- **Home Screen:** Centered sparkle emblem, *"How can I help you today? — Ask about workers, stock, salary or reports"*, and one-tap suggestion chips (`Show today's attendance`, `How many workers are absent today?`, `Show today's stock overview`, `Who is absent today?`).
+- **Smart Clarification (Hinglish):** When asked an ambiguous query (`Show today's stock overview`), Pramukh AI asks a natural follow-up in Hinglish: *"Stock se aap available stock, production stock, completed stock, ya worker-wise stock me se kiski baat kar rahe hain?"*
+- **Grounded Live ERP Data Reply:** After clarifying `available stock`, returns structured real-time metrics (`Total Diamonds: 199 pcs`, `Total Carat Weight: 255.955 cts`, `Total Stock Value: ₹19,14,000.00`, `Total Parcels: 168 parcels`) and offers deeper breakdowns by shape, charni/sieve size, or lot.
+- **Attendance Query:** Handles direct HR lookups (`How many workers are absent today?` → `"There are currently 0 attendance logs."`).
+
+#### 6b. Account Security (`Change Password`)
 
 ![Shared Account Security — Change Password Screen](screenshots/09-change-password.png)
 
