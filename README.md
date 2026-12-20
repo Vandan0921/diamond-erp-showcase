@@ -300,6 +300,5 @@ Source code is private. Available for review on request.
 
 ## Contact
 
-- **Email:** TODO — add your email address
-- **LinkedIn:** TODO — add your LinkedIn profile URL
-- **GitHub (Showcase Repo):** TODO — add the public showcase repository URL once published
+- **Email:** vandansutariya921@gmail.com
+- **LinkedIn:** linkedin.com/in/vandan-sutariya-32585a376/
